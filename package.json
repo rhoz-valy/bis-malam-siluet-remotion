@@ -5,7 +5,9 @@
   "main": "src/index.ts",
   "scripts": {
     "dev": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts BisMalam out/bis-malam-remotion-15-detik.mp4"
+    "render": "remotion render src/index.ts BisMalam out/bis-malam-remotion-15-detik.mp4",
+    "render:preview": "remotion render src/index.ts SatuSuroPreview out/satu-suro-preview.mp4 --browser-executable=/usr/bin/google-chrome",
+    "render:story": "remotion render src/index.ts SatuSuro out/satu-suro-15-menit.mp4 --browser-executable=/usr/bin/google-chrome"
   },
   "keywords": [],
   "author": "",

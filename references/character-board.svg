@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#151826"/>
+  <rect y="540" width="1280" height="180" fill="#090b12"/>
+  <text x="58" y="70" fill="#eee8dc" font-family="Georgia,serif" font-size="38">Referensi Karakter — “Jangan Keluar Saat Malam Satu Suro”</text>
+  <text x="60" y="112" fill="#aeb1bb" font-family="Arial,sans-serif" font-size="18">Siluet campuran tradisional dan modern • tanpa detail wajah • kontras tinggi</text>
+
+  <g transform="translate(205 155)">
+    <text x="-75" y="-18" fill="#d2c7bf" font-family="Arial,sans-serif" font-size="20">ARGA</text>
+    <text x="-75" y="12" fill="#777d8d" font-family="Arial,sans-serif" font-size="14">kaos modern • jaket • tenang</text>
+    <circle cx="0" cy="85" r="50" fill="#020309"/>
+    <path d="M-74 145 Q0 125 74 145 L54 328 L-54 328Z" fill="#020309"/>
+    <path d="M-58 160 L-108 285" stroke="#020309" stroke-width="28" stroke-linecap="round"/>
+    <path d="M58 160 L108 285" stroke="#020309" stroke-width="28" stroke-linecap="round"/>
+    <path d="M-32 320 L-42 405 M32 320 L42 405" stroke="#020309" stroke-width="34" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(590 155)">
+    <text x="-85" y="-18" fill="#d2c7bf" font-family="Arial,sans-serif" font-size="20">IBU</text>
+    <text x="-85" y="12" fill="#777d8d" font-family="Arial,sans-serif" font-size="14">kain lurik • kebaya • tenang</text>
+    <circle cx="0" cy="83" r="46" fill="#020309"/>
+    <path d="M-58 125 Q0 108 58 125 L42 198 L92 328 L-92 328 L-42 198Z" fill="#020309"/>
+    <path d="M-72 135 L-128 298 M72 135 L128 298" stroke="#020309" stroke-width="20" stroke-linecap="round"/>
+    <path d="M-48 320 L-58 405 M48 320 L58 405" stroke="#020309" stroke-width="32" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(1010 155)">
+    <text x="-72" y="-18" fill="#d2c7bf" font-family="Arial,sans-serif" font-size="20">PENYERU</text>
+    <text x="-72" y="12" fill="#777d8d" font-family="Arial,sans-serif" font-size="14">topeng kosong • kain terurai</text>
+    <ellipse cx="0" cy="88" rx="58" ry="70" fill="#020309"/>
+    <ellipse cx="-18" cy="78" rx="8" ry="13" fill="#151826"/>
+    <ellipse cx="18" cy="78" rx="8" ry="13" fill="#151826"/>
+    <path d="M-74 145 Q0 118 74 145 L58 330 L-58 330Z" fill="#020309"/>
+    <path d="M-58 150 L-128 330 M58 150 L128 330" stroke="#020309" stroke-width="24" stroke-linecap="round"/>
+    <path d="M-35 325 L-48 410 M35 325 L48 410" stroke="#020309" stroke-width="38" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(0 620)">
+    <rect x="58" y="-18" width="1164" height="1" fill="#777d8d"/>
+    <circle cx="70" cy="30" r="9" fill="#020309"/>
+    <text x="92" y="36" fill="#aeb1bb" font-family="Arial,sans-serif" font-size="16">Arga = proporsi manusia nyata</text>
+    <circle cx="360" cy="30" r="9" fill="#020309"/>
+    <text x="382" y="36" fill="#aeb1bb" font-family="Arial,sans-serif" font-size="16">Ibu = bentuk kebaya/kain tradisional</text>
+    <circle cx="710" cy="30" r="9" fill="#020309"/>
+    <text x="732" y="36" fill="#aeb1bb" font-family="Arial,sans-serif" font-size="16">Penyeru = topeng dan kain panjang</text>
+  </g>
+</svg>

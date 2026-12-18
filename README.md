@@ -1,10 +1,22 @@
-# Bis Malam - Animasi Siluet Remotion
+# Jangan Keluar Saat Malam Satu Suro
 
-Animasi siluet 2D berdurasi 15 detik bertema bis malam, dibuat dengan [Remotion](https://github.com/remotion-dev/remotion).
+Template cerita horor siluet 2D berdurasi tepat 15 menit. Cerita dapat diedit langsung pada `src/story.ts`.
 
 ## Pratinjau
 
-File MP4 hasil render tersedia di `bis-malam-remotion-15-detik.mp4`.
+Komposisi tersedia:
+
+- `SatuSuro` — cerita utama, 15 menit, 1280×720, 30 fps
+- `SatuSuroPreview` — pratinjau 15 detik
+- `BisMalam` — contoh animasi sebelumnya
+
+## Referensi karakter
+
+Lembar referensi campuran tradisional dan modern tersedia di `references/character-board.svg`. Karakter utamanya:
+
+- **Arga:** tokoh modern dengan kaos dan jaket
+- **Ibu:** siluet tradisional dengan kebaya dan kain lurik
+- **Penyeru:** tokoh supernatural bertopeng kosong dan kain terurai
 
 ## Persyaratan
 
@@ -21,7 +33,8 @@ npm run dev
 ## Merender video
 
 ```bash
-npm run render
+npm run render:preview
+npm run render:story
 ```
 
-Hasil render akan tersimpan di `out/bis-malam-remotion-15-detik.mp4`.
+Hasil render tersimpan di direktori `out/`.
