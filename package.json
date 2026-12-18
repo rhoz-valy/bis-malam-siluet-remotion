@@ -1,0 +1,21 @@
+{
+  "name": "bis-malam-siluet-remotion",
+  "version": "1.0.0",
+  "description": "Animasi siluet 2D 15 detik bertema bis malam",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts BisMalam out/bis-malam-remotion-15-detik.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550"
+  }
+}
